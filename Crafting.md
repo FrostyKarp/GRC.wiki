@@ -1,5 +1,8 @@
 Crafting Recipes (Quick note, I took these pictures with a texture pack, so all swords look slightly different):
 
+Cursed Tomb:
+![Capture10](https://user-images.githubusercontent.com/105432292/168073785-8bba4b0b-339c-46dc-a3bd-b1d6a38103d2.PNG)
+
 Ax-olotl's Artbrush:
 ![Capture2](https://user-images.githubusercontent.com/105432292/168073134-e95852e3-f9eb-4d51-8704-580c31c93638.PNG)
 
